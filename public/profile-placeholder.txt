@@ -1,0 +1,1 @@
+Replace this placeholder with Ronit's profile photo and update the hero profile area in src/main.jsx.
