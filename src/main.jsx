@@ -235,9 +235,13 @@ function App() {
                 Explore My Work <ArrowUpRight />
               </a>
 
-              <a href="/resume.pdf" className="secondary-btn" download>
-                Download Resume <Download />
-              </a>
+              <a
+  href={`${import.meta.env.BASE_URL}resume1.pdf`}
+  className="secondary-btn"
+  download
+>
+  Download Resume <Download />
+</a>
 
             </div>
 
@@ -270,7 +274,7 @@ function App() {
 
             <div className="profile-frame">
               <img
-                src="/tillu%20photo.jpeg"
+                src={`${import.meta.env.BASE_URL}tillu%20photo.jpeg`}
                 alt="Ronit Tiwari"
                 className="profile-photo"
               />
